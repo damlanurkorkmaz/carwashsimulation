@@ -1,0 +1,23 @@
+# Godot 4
+.godot/
+/android/
+*.translation
+
+# Export çıktıları
+build/
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# İmzalama dosyaları ve gizli anahtarlar asla depoya girmez
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.p8
+export_credentials.cfg
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
